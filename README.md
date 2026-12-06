@@ -1,1 +1,1 @@
-Version MAIN de la ligne 1
+Version finale choisie pour README
